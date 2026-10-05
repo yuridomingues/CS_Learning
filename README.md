@@ -1,14 +1,42 @@
+# CS Learning
 
+Meu caderno de estudos de Computer Science.
 
-This repository is a personal project to document my Computer Science self-learning journey.
-The goal is to organize and share study notes, code examples, and resources as I explore topics like OOP, data structures, algorithms, and system design.
+A ideia aqui não é colecionar conteúdo. É manter uma base pequena, conectada e revisável sobre os fundamentos que continuam úteis mesmo quando ferramentas e frameworks mudam.
 
-- Project Status
+## Como navegar
 
-Currently, I’m still structuring the learning workflow and taking notes on how to integrate tools like Obsidian for study reminders and knowledge management.
-The first commits with notes and code samples will appear here soon.
+Comece por [[00 - Home]] e siga o [[01 - Roadmap]].
 
-- Contributing
+```text
+00 - Home
+01 - Fundamentos
+02 - Estruturas e Algoritmos
+03 - Sistemas
+04 - Redes
+05 - Dados
+06 - Engenharia de Software
+07 - Teoria
+08 - Sistemas Distribuídos
+09 - Segurança
+10 - Projetos
+11 - Revisões
+12 - Referências
+```
 
-Contributions are welcome!
-Feel free to open issues with suggestions or submit pull requests to add resources, improve notes, or fix mistakes.
+## Método
+
+Em cada assunto:
+
+1. entender o modelo mental
+2. fechar a nota e explicar com palavras próprias
+3. resolver uma pergunta ou escrever um exemplo
+4. revisar depois de 1, 7 e 30 dias
+
+As notas usam links do Obsidian, Mermaid, exemplos em Python e referências de cursos, livros e materiais públicos.
+
+## Referência principal
+
+* [roadmap.sh Computer Science](https://roadmap.sh/computer-science)
+* [Teach Yourself Computer Science](https://teachyourselfcs.com/)
+* [OSSU Computer Science](https://github.com/ossu/computer-science)
